@@ -1,16 +1,19 @@
 <!DOCTYPE html>
-<html>
+<!-- CIS133DA - Section 27531 - Lesson 12 -->
+<html lang="en">
 
 <head>
-    <title></title>
+    <title>Accessibility | Paws for a Cause Arizona</title>
     <meta charset="UTF-8">
-    <meta name="author" content="First Last">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mila Slivovska">
+    <meta name="description" content="Learn about website accessibility and common barriers faced by web users.">
     <link href="css/styles.css" rel="stylesheet">
 </head>
 
 <body>
     <header>
-        <h1>Accessibility<h1>
+       <h1>Accessibility</h1>
         <nav>
             <a href="#">Accessibility</a>
         </nav>
@@ -19,100 +22,156 @@
     <main>
         <h2>Our Commitment to Accessibility</h2>
 
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus libero id fringilla porttitor. Mauris
-            lacinia lorem sit amet nisl dignissim vulputate. Donec ut feugiat libero. Integer scelerisque ex at ex
-            tempor, porta lacinia felis euismod. Mauris at aliquet velit. Sed eu nibh eu metus tristique porttitor
-            euismod quis felis. Proin ac purus elementum, condimentum odio eget, feugiat turpis. Duis dignissim eu est
-            rutrum accumsan. Fusce dapibus finibus arcu in pharetra. Sed tempor consequat placerat. Vivamus convallis
-            sapien eget eros hendrerit, eu lobortis justo rutrum. Suspendisse sit amet leo metus.</p>
+        <p>
+            At Paws for a Cause Arizona, we are committed to making our website
+            accessible and welcoming to everyone. We strive to provide clear
+            information, accessible content, and an inclusive experience for
+            all visitors, regardless of their abilities.
+        </p>
 
-        <img src="access-image.jpg">
+        <img src="images/access-image.jpg" alt="Illustration representing people with different disabilities">
 
-        <h3>Web Users and Web Accessibility</h5>
+       <h2>Web Users and Web Accessibility</h2>
             <table>
+                 <caption>Common Disabilities, Website Barriers, and Accessibility Solutions</caption>
                 <tr>
-                    <th>Disability</th>
-                    <th>Description</th>
-                    <td>Common Barriers</th>
-                    <th>Accessibility Principles to Apply</th>
+                    <th scope="col">Disability</th>
+                    <th scope="col">Description</th>
+                    <th scope="col">Common Barriers</th>
+                    <th scope="col">Accessibility Principles to Apply</th>
                 </tr>
+
                 <tr>
                     <td>Auditory</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
+                    <td>People who have hearing loss or are deaf and may have difficulty hearing audio content.</td>
+                    <td>Videos without captions, audio without transcripts, and websites that rely only on sound or voice interactions.</td>
+                    <td>Perceivable: Provide captions, transcripts, visual alerts, and adjustable caption settings so information is available without relying only on sound.</td>
                 </tr>
                 <tr>
                     <td>Cognitive and Neurological</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
+                    <td>People who may have difficulties with memory, attention, learning, reading, understanding information, or processing information.</td>
+                    <td>Complicated instructions, confusing navigation, long blocks of text, flashing content, and forms with multiple steps.</td>
+                    <td>Understandable: Use clear language, consistent navigation, organized headings, simple instructions, and predictable website behavior.</td>
                 </tr>
+
                 <tr>
-                    <td>Physical</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
+                     <td>Physical</td>
+                    <td>People who have limited movement, strength, coordination, or dexterity.</td>
+                    <td>Websites that require precise mouse movements, small clickable buttons, short time limits, or keyboard-inaccessible controls.</td>
+                    <td>Operable: Make all website functions available through a keyboard, provide enough time to complete tasks, and use large, easy-to-select controls.</td>
                 </tr>
+
                 <tr>
                     <td>Speech</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
+                    <td>People who have difficulty producing speech or communicating verbally.</td>
+                    <td>Websites that require voice commands, spoken responses, or phone calls without alternative communication methods.</td>
+                    <td>Operable: Provide alternatives to voice-only interactions, such as text-based forms, email, and messaging options.</td>
                 </tr>
+
                 <tr>
-                    <td>Visual</td>
-                    <td></td>
-                    <td></td>
-                    <td></td>
+                     <td>Visual</td>
+                    <td>People who are blind, have low vision, or have difficulty distinguishing colors.</td>
+                    <td>Images without alternative text, poor color contrast, small text, and websites that cannot be used with screen readers.</td>
+                    <td>Perceivable: Provide descriptive alternative text, sufficient color contrast, resizable text, and content that works with screen readers.</td>
                 </tr>
+
             </table>
 
-            <h1>Survey</h1>
+            <h2>Survey</h2>
             <form name="myForm" id="test" action="https://secure.riosalado.edu/cis-course-resources/postscript.aspx"
                 method="post">
                 <p>We'd love to hear from you regarding the Accessibility of our website. If you'd like, please take
                     this brief survey and leave us your name and email address if you'd like us to get back in contact
                     with you.</p>
 
-                <h3>Feedback Type</h3>
-                <p>What type of feedback would you like to share? <em>Please select all that apply</em>:</p>
+                <fieldset>
+        <legend>Feedback Type</legend>
+        <p>What type of feedback would you like to share? <em>Please select all that apply</em>:</p>
 
-                <input type="checkbox" name="Type" value="Suggestion"> Suggestion on how to improve Accessibility on the
-                website<br>
-                <input type="checkbox" name="Type" value="Issue"> Issue with the Accessibility of the website<br>
-                <input type="checkbox" name="Type" value="Comment"> Share a comment about how our Accessibility features
-                helped you or others<br>
+                <label>
+                <input type="checkbox" name="Type" value="Suggestion">
+                Suggestion on how to improve accessibility on the website
+                </label><br>
 
-                <h3>Satisfaction</h3>
-                <p>How satisfied are you with the Accessibility features we provide?</p>
+                 <label>
+                <input type="checkbox" name="Type" value="Issue">
+                Issue with the accessibility of the website
+                </label><br>
 
-                <input type="radio" name="Satisfaction" value="5 - Very Satisfied"> 5 - Very Satisfied<br>
-                <input type="radio" name="Satisfaction" value="4"> 4<br>
-                <input type="radio" name="Satisfaction" value="3"> 3<br>
-                <input type="radio" name="Satisfaction" value="2"> 2<br>
-                <input type="radio" name="Satisfaction" value="1"> 1<br>
-                <input type="radio" name="Satisfaction" value="0 - Very Dissatisfied"> 0 - Very Dissatisfied<br>
+                <label>
+                <input type="checkbox" name="Type" value="Comment">
+                Share a comment about how our accessibility features helped you
+                </label><br>
+                </fieldset>
+
+                <fieldset>
+        <legend>Satisfaction</legend>
+        <p>How satisfied are you with the Accessibility features we provide?</p>
+
+               <label>
+                <input type="radio" name="Satisfaction" value="5 - Very Satisfied">
+                5 - Very Satisfied
+            </label><br>
+
+            <label>
+                <input type="radio" name="Satisfaction" value="4">
+                4
+            </label><br>
+
+            <label>
+                <input type="radio" name="Satisfaction" value="3">
+                3
+            </label><br>
+
+            <label>
+                <input type="radio" name="Satisfaction" value="2">
+                2
+            </label><br>
+
+            <label>
+                <input type="radio" name="Satisfaction" value="1">
+                1
+            </label><br>
+
+            <label>
+                <input type="radio" name="Satisfaction" value="0 - Very Dissatisfied">
+                0 - Very Dissatisfied
+            </label><br>
+            </fieldset>
 
                 <h3>Improvements</h3>
                 <p>Please enter any feedback you have to provide you with a better service:<br>
 
-                    <textarea name="Feedback" rows="5" cols="60"></textarea>
+                    <label for="feedback">Please enter your feedback:</label><br>
+                <textarea id="feedback" name="Feedback" rows="5" cols="60"></textarea>
                 </p><br>
 
                 <h3>Contact Details (Optional)</h3>
-                Name: <input type="text" name="FirstName"><br>
-                Email Address: <input type="email" name="EmailAddress"><br>
-
+                <label for="first-name">Name:</label>
+                <input type="text" id="first-name" name="FirstName"><br>
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="EmailAddress"><br>
                 <input type="submit" value="Submit">
 
             </form>
     </main>
     <footer>
-        <!- Citation for image used on the page ->
+       <!-- Citation for image used on the page -->
             <p style="text-align:center;">Renma, Cris (2016). [Untitled photograph of different disabilities]. Retrieved
                 from <a href="https://pixabay.com/en/accessibility-disability-1682903/">Pixabay</a></p>
     </footer>
-</body>
 
+</body>
+<!--
+WAVE Accessibility Evaluation Results:
+Initial evaluation identified seven missing form labels,
+two missing fieldsets, and two contrast issues.
+
+Corrections made:
+- Added labels to all radio buttons and the feedback textarea.
+- Added fieldsets and legends to group related form controls.
+- Changed footer link color to improve contrast.
+
+The page was evaluated again with WAVE and received a score of 10/10.
+-->
 </html>
